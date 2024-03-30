@@ -5,7 +5,7 @@
 
 2. Enter your registered email and password in the designated fields.  
 
-3. Click on the "Log-in" button to proceed.  
+3. Click on the "Submit" button to proceed.  
 
 4. Upon successful validation of your credentials, you will be directed to the Two-Factor Authentication (2FA) page.  
 
@@ -22,7 +22,7 @@
 
 2. Enter your registered email and password in the designated fields.  
 
-3. Click on the "Log-in" button to proceed.
+3. Click on the "Submit" button to proceed.
 
 4. Upon successful validation of your credentials, you will be directed to the Two-Factor Authentication (2FA) page.
 
