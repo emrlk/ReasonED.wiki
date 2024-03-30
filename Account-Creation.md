@@ -1,6 +1,6 @@
 **Authors:** Alysha Morgan
 
-# Student Account Creation 
+# Student Sign-Up
 1. Navigate to the sign-up button on the ReasonED platform.  
 
 2. Select "Students" as the user type  from the provided options: Teachers or Students.  
@@ -19,7 +19,7 @@
 
 7. The confirmation email will include either a verification link or a six-digit code for the student to click or enter to activate their account.  
 
-# Teacher Account Creation
+# Teacher Sign-Up
 1. Navigate to the sign-up button on the ReasonED platform.  
 
 2. Select "Teachers" as the user type from the provided options: Teachers or Students.  
