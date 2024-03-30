@@ -18,4 +18,33 @@
 8. Once your password is reset, you can log-in to your account using the new credentials.  
 
 # Password Reset After Log-in
-1. Navigate to the log-in button on the ReasonED platform.  
+1. Log-in to your ReasonED account.  
+
+2. Navigate to the profile or settings page.
+
+3. Click on the "Edit Account" link.
+
+4. Click on the "Change Password" link.
+
+5. Enter your current password and then your desired password.
+
+6. Confirm the new password by entering it again.
+
+7. Save the changes.
+
+8. Your password is now updated, and you can continue using your account with the new password.
+
+# Username Change After Log-in (Students Only)
+1. Log-in to your ReasonED account.  
+
+2. Navigate to the profile or settings page.
+
+3. Click on the "Edit Account" link.
+
+4. Click on the "Change Username" link.
+
+5. Enter your new desired username in the provided field.
+
+6. Save the changes.
+
+7. Your username is now updated, and you will see the new username on your dashboard.
