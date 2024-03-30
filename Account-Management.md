@@ -1,4 +1,4 @@
-**Authors**: Alysha Morgan
+**Authors:** Alysha Morgan
 
 # Account Creation - Students
 a. Navigate to the sign-up button on the ReasonED platform.  
