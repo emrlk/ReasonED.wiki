@@ -1,3 +1,5 @@
+**Authors:** Daniel Cieslinski
+
 * American Psychological Association. (n.d.). Apa Dictionary of Psychology. https://dictionary.apa.org/critical-thinking 
 * American Psychological Association. (n.d.). Apa Dictionary of Psychology. American Psychological Association. https://dictionary.apa.org/confirmation-bias 
 * Bouygues, H. L. (2022, June). Teaching Critical Thinking in K-12: When There’s A Will But Not Always A Way. https://reboot-foundation.org/. https://reboot-foundation.org/wp-content/uploads/2022/07/Reboot-White-Paper_NAEP-5.pdf 
