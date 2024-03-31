@@ -11,7 +11,7 @@ Join us in fostering informed discussions, combating misinformation online, and 
 # Table of Contents
 | Section                  | Description |
 | ---------------------    |:-------------:|
-| [[Account Creation|Account Creation]]         | This section covers how to create and verify your account for both Students and Teachers |
+| [Account Creation](#Account Creation)         | This section covers how to create and verify your account for both Students and Teachers |
 | Account Management       | How to reset your password, how to change your password, how to change your username |
 | Contact Us               | How to contact us via our contact us form |
 | Games                    | Brief overview of some of the provided games from ReasonED and how to play them |
