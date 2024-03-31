@@ -1,7 +1,5 @@
 **Authors:** Areeb Nabi
 
-# Contact Us Form Instructions
-
 To get in touch with us via our website form and to offer any resources you may have, please follow these simple steps:
 
 1. **Navigate to the Contact Form:**
