@@ -7,7 +7,7 @@ To get in touch with us via our website form and to offer any resources you may 
    - Select "Resources" from the dropdown menu.
 
 2. **Access the Form:**
-   - Click on the "Contact Us!" link.
+   - Under Educational Resources, click on the "Contact Us!" link.
 
 3. **Fill out the Form:**
    - You will be directed to a form where you can enter the following details:
