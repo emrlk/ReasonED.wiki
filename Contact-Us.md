@@ -1,14 +1,23 @@
-**Authors:** Areeb Nabi
+**Author:** Areeb Nabi
 
-1. Hover on "Teachers" from the navigation bar.
+# Contact Us Form Instructions
 
-2. Select Resources from the drop down menu.
+To get in touch with us via our website form, please follow these simple steps:
 
-3. Click on the "Contact Us!" button to proceed. From there you will be navigated to a form.
+1. **Navigate to the Contact Form:**
+   - Hover over the "Teachers" option in the navigation bar.
+   - Select "Resources" from the dropdown menu.
 
-4. Fill out the following information:
-- Full name
-- Email address
-- Your message or suggestion
+2. **Access the Form:**
+   - Click on the "Contact Us!" button.
 
-5. When finished, click on the "Submit" button.
+3. **Fill out the Form:**
+   - You will be directed to a form where you can enter the following details:
+     - Full Name
+     - Email Address
+     - Your Message or Suggestion
+
+4. **Submit Your Information:**
+   - Once you've completed the form, click on the "Submit" button.
+
+Thank you for reaching out to us! We'll get back to you as soon as possible.
