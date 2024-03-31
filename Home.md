@@ -8,7 +8,7 @@ Utilizing interactive 2D games, customized readings, and comprehensive teaching 
 
 Join us in fostering informed discussions, combating misinformation online, and creating an immersive learning environment conducive to the cultivation of critical thinking skills and the promotion of logical reasoning.
 
-[Account Creation](account_creation)
+[Account Creation](Account-Creation)
 # Table of Contents
 | Section                  | Description |
 | ---------------------    |:-------------:|
