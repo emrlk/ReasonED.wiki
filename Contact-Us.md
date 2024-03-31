@@ -9,7 +9,7 @@ To get in touch with us via our website form, please follow these simple steps:
    - Select "Resources" from the dropdown menu.
 
 2. **Access the Form:**
-   - Click on the "Contact Us!" button.
+   - Click on the "Contact Us!" link.
 
 3. **Fill out the Form:**
    - You will be directed to a form where you can enter the following details:
@@ -19,5 +19,3 @@ To get in touch with us via our website form, please follow these simple steps:
 
 4. **Submit Your Information:**
    - Once you've completed the form, click on the "Submit" button.
-
-Thank you for reaching out to us! We'll get back to you as soon as possible.
