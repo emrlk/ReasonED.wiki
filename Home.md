@@ -16,5 +16,5 @@ Join us in fostering informed discussions, combating misinformation online, and 
 | [Contact Us](Contact-Us)                             | How to contact us via our contact us form |
 | [Games](Games)                                       | Brief overview of some of the provided games from ReasonED and how to play them |
 | [Glossary and Definitions](Glossary-and-Definitions) | Glossary and Definitions |
-| [Log In](Log-In)                                     | Understanding how to log in with 2fa (2 factor authentication) for both Students and Teachers |
+| [Log In](Log-in)                                     | Understanding how to log in with 2fa (2 factor authentication) for both Students and Teachers |
 | [References](References)                             | List of references |
