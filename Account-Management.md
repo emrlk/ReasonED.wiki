@@ -3,7 +3,9 @@
 # Password Reset Before Log-in
 1. Navigate to the log-in button on the ReasonED platform.  
 
-2. Click on the "Forgot Password?" link below the log-in form.  
+2. Click on the "Forgot Password?" link below the log-in form. 
+ 
+![Screenshot (3276)](https://github.com/emrlk/ReasonED/assets/112445070/87f1ae22-3f81-4d2f-b27f-ce46f487c5b9)
 
 3. Enter your registered email address in the provided field.  
 
