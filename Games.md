@@ -9,7 +9,7 @@ Straw Manny is a game that focuses on the straw man fallacy. - Incomplete
 ### How to play
 - Upon loading the game to the main menu the user will be greeted with two options, [Tutorial](#straw-manny-tutorial) and [Play](#play-straw-manny)
 ##### Straw Manny Tutorial
-
+- This will load you into the tutorial level. Here you will learn the basics on how to play the game such as how to handle combat, inventory items, and powerups.
 ##### Play Straw Manny
 
 # Hasty Harry
