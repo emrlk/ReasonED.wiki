@@ -27,5 +27,9 @@ During a challenge, the knight will make a random claim (e.g. "Wheat is an effec
 ## Combat
 During combat, the player can click on the enemy knight to do a small amount of damage. At this stage in the prototype, the knight does not fight back, so the player is free to take as much time as necessary to defeat the knight. Items in the inventory can be used by clicking on them - this will consume the item and trigger an effect in combat. When the knight reaches 0 HP, it is defeated, and the game displays a popup saying that strength, ability use bonus, and score has been increased. These attributes do not affect gameplay currently. Clicking on the continue button in the popup will return the player to the overworld.
 
+![Screenshot (3376)](https://github.com/emrlk/ReasonED/assets/112445070/7ae4a75f-cd3e-430d-a7b4-2e9bc9e49077)
+
+![Screenshot (3377)](https://github.com/emrlk/ReasonED/assets/112445070/79511bc6-52f6-4dac-b2ab-a411e23e68e1)
+
 ## Items
 (TODO)
