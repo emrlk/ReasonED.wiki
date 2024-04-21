@@ -1,10 +1,12 @@
-**Authors:** Daniel Cieslinski
+**Authors:** Daniel Cieslinski, Alysha Morgan
 
 # Overview
 The gameplay loop of Straw Manny is as follows: find enemy knights in the overworld, challenge the claims that they made, and defeat them in combat using items acquired in the overworld.
 
 ## Title Screen
 There are two buttons: Tutorial and Play. Both of them start the game, but the Tutorial button additionally enables one-time tutorial popups that occur during gameplay. Sound can be toggled on and off by clicking on the button in the top-left corner.
+
+![Screenshot (3367)](https://github.com/emrlk/ReasonED/assets/112445070/c859d3c3-eba6-4813-95b1-d2618de2d030)
 
 ## Overworld
 Depending on the button selected in the title screen, a tutorial popup might appear when entering the overworld for the first time. When such a popup is active, player movement is disabled. The popup can be removed by clicking on the checkmark button within it.
