@@ -1,6 +1,6 @@
 **Authors:** Daniel Cieslinski
 
-# Straw Manny Prototype User Manual
+# Overview
 The gameplay loop of Straw Manny is as follows: find enemy knights in the overworld, challenge the claims that they made, and defeat them in combat using items acquired in the overworld.
 
 ## Title Screen
