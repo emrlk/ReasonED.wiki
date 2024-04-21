@@ -19,6 +19,8 @@ Manny can be moved through the WASD keys. Pressing the ESC key will also bring u
 
 To interact with the game world, the player must simply collide with an entity. When colliding with an item, an effect will either be applied immediately, or the item will be added to the inventory with a maximum of four items. Colliding with a knight will trigger a challenge.
 
+![Screenshot (3382)](https://github.com/emrlk/ReasonED/assets/112445070/edef97d3-1220-4471-a360-cf5c775dc9da)
+
 ## Challenges
 During a challenge, the knight will make a random claim (e.g. "Wheat is an effective crop for our farmers to grow."). Three responses will be displayed, and the player must determine which response is logically sound. Clicking on the correct response will trigger a combat sequence. Conversely, clicking on an incorrect response (and thus making a strawman argument) will trigger a brief cutscene where Manny fights a strawman, losing a life. Losing all lives will trigger a game over screen - gameplay can be restarted by clicking on the arrow button.
 
