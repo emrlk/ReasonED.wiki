@@ -1,7 +1,9 @@
-**Authors:** Daniel Cieslinski, Alysha Morgan, Areeb Nabi
+**Authors:** Daniel Cieslinski, Alysha Morgan, Areeb Nabi, Emily Louk
 
 # Overview
-The gameplay loop of Straw Manny is as follows: find enemy knights in the overworld, challenge the claims that they made, and defeat them in combat using items acquired in the overworld.
+Straw Manny is a hopeful knight who needs better training. He only practices combat on fake straw men because they’re easier to hit. As a result, he isn’t a very skilled fighter. Players need to help Manny build his combat skills by attacking real opponents rather than fake ones, teaching the concept of the "straw man" fallacy.
+
+Players will navigate through a training field with Manny where he can run into real opponents as well as find combat abilities. When players run into an opponent, the opponent will present a claim that Manny needs to counter. Players will help him pick the correct response. If the correct one is chosen, players can attack the opponent and use their collected abilities. If the player selects a response to a distorted version of the opponent’s claim (straw man response), Manny misses the opponent and attacks a nearby straw man instead. 
 
 ## Title Screen
 The Title Screen offers two options: "Tutorial" and "Play". Both options start the game, but selecting "Tutorial" enables helpful popups during gameplay. Sound can be toggled on or off by clicking the button in the top-left corner.
