@@ -34,4 +34,32 @@ During combat, the player can click on the enemy knight to do a small amount of 
 ![Screenshot (3377)](https://github.com/emrlk/ReasonED/assets/112445070/79511bc6-52f6-4dac-b2ab-a411e23e68e1)
 
 ## Items
-(TODO)
+**Boots**
+
+![manny_boots](https://github.com/emrlk/ReasonED/assets/113473558/6db9c7e1-04d2-4a67-803f-5617fb54762b)
+
+Gives Manny faster movement in the overworld. Effect activates immediately on collision.
+
+**Potion**
+
+![manny_potion](https://github.com/emrlk/ReasonED/assets/113473558/61d02551-3771-456c-8661-14f41e83c20d)
+
+Gives Manny increased attack damage against enemy knights for a short period. Must be used in combat.
+
+**Sword**
+
+![manny_sword](https://github.com/emrlk/ReasonED/assets/113473558/809ac5f3-59f4-4000-b78c-a0c4cde67d51)
+
+Does a large amount of damage to enemy knights. Must be used in combat.
+
+**Staff**
+
+![manny_staff](https://github.com/emrlk/ReasonED/assets/113473558/968a2fa2-d413-411c-9050-1ab778c821e5)
+
+Can be used in combat but currently has no effect.
+
+**Extra Life**
+
+![manny_extra_life](https://github.com/emrlk/ReasonED/assets/113473558/94b9d1bf-481c-4228-b096-7f9bd92d003d)
+
+Can be used in combat but currently causes crashes the game when doing so.
