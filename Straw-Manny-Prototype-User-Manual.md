@@ -19,17 +19,17 @@ Manny can be moved using the WASD keys. Pressing the ESC key brings up the optio
 
 ![Screenshot (3370)](https://github.com/emrlk/ReasonED/assets/112445070/264f556a-7ffb-4112-a8a8-9d5b1a22219c)
 
-Players interact with the game world by colliding with entities. When colliding with an item, its effect is either immediately applied, or the item is added to the inventory, with a maximum of four items. Colliding with a knight triggers a challenge.
+Players interact with the game world by picking up powerups, combat abilities, and running into enemy knights. When a power-up is picked up, its effect is immediately applied. When a combat ability is picked up, it is added to the player's inventory. Players can collect a maximum of four combat abilities. Colliding with a knight triggers a fallacy challenge.
 
 ![Screenshot (3382)](https://github.com/emrlk/ReasonED/assets/112445070/edef97d3-1220-4471-a360-cf5c775dc9da)
 
 ## Challenges
-During a challenge, the knight will make a random claim (e.g. "Wheat is an effective crop for our farmers to grow."). Three responses will be displayed, and the player must determine which response is logically sound. Clicking on the correct response will trigger a combat sequence. Conversely, clicking on an incorrect response (and thus making a strawman argument) will trigger a brief cutscene where Manny fights a strawman, losing a life. Losing all lives will trigger a game over screen - gameplay can be restarted by clicking on the arrow button.
+During a challenge, the knight will make a random claim (e.g. "Wheat is an effective crop for our farmers to grow."). Three responses will be displayed, and the player must determine which response is logically sound. Clicking on the correct response allows the player to begin attacking the knight, using any abilities they have collected. Conversely, clicking on an incorrect response (and thus making a strawman argument) causes Manny to attack a strawman, and subsequently lose a life. Players lose a level if all 3 lives are lost and must restart the level by clicking the continue arrow.
 
 ![Screenshot (3374)](https://github.com/emrlk/ReasonED/assets/112445070/be9b911f-82dd-4bb3-8b07-1bcec7722a0e)
 
 ## Combat
-During combat, the player can click on the enemy knight to do a small amount of damage. At this stage in the prototype, the knight does not fight back, so the player is free to take as much time as necessary to defeat the knight. Items in the inventory can be used by clicking on them - this will consume the item and trigger an effect in combat. When the knight reaches 0 HP, it is defeated, and the game displays a popup saying that strength, ability use bonus, and score has been increased. These attributes do not affect gameplay currently. Clicking on the continue button in the popup will return the player to the overworld.
+During combat, the player can click on the enemy knight to do a basic attack. Basic attacks deal small amounts of damage compared to abilities. At this stage in the prototype, the knight does not fight back, so the player is free to take as much time as necessary to defeat the knight. Collected abilities can be used by clicking on them - this will consume the ability and trigger its effect in combat. When the knight reaches 0 HP, it is defeated. Once defeated, the hypothetical strength increase, ability use bonus, and score increase is shown. These score attributes do not affect gameplay currently and are not fully implemented. Clicking on the continue button in the popup will return the player to the training ground to continue collecting items and finding knights to challenge. 
 
 ![Screenshot (3376)](https://github.com/emrlk/ReasonED/assets/112445070/7ae4a75f-cd3e-430d-a7b4-2e9bc9e49077)
 
@@ -40,7 +40,7 @@ During combat, the player can click on the enemy knight to do a small amount of 
 
 ![manny_boots](https://github.com/emrlk/ReasonED/assets/113473558/6db9c7e1-04d2-4a67-803f-5617fb54762b)
 
-Gives Manny faster movement in the overworld. Effect activates immediately on collision.
+Gives Manny faster movement in the training grounds. Effect activates immediately.
 
 **Potion**
 
