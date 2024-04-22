@@ -27,7 +27,7 @@ Due to time constraints, the logic for challenging Harry was not implemented. Th
 
 ## Artifacts
 
-**Planet 1: Earth-like**
+**_Planet 1: Earth-like_**
 
 **Large Tooth**
 
@@ -65,7 +65,7 @@ Example Claim: "Life here must've been stuck to the ground, I don't see any bird
 
 Example Claim: "The wildlife is probably exclusive to dry land, I mean look at how many fossils are around!"
 
-**Planet 2: Alien Ruins**
+**_Planet 2: Alien Ruins_**
 
 **Statue with Text**
 
@@ -103,7 +103,7 @@ Example Claim: "They must've gone extinct somehow, there is no way they got off 
 
 Example Claim: "The aliens must've run out of food, that is why they're no longer here."
 
-**Planet 3: Crystal Planet**
+**_Planet 3: Crystal Planet_**
 
 **Crystal Bug**
 
