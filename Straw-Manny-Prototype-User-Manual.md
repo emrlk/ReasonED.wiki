@@ -1,23 +1,23 @@
-**Authors:** Daniel Cieslinski, Alysha Morgan
+**Authors:** Daniel Cieslinski, Alysha Morgan, Areeb Nabi
 
 # Overview
 The gameplay loop of Straw Manny is as follows: find enemy knights in the overworld, challenge the claims that they made, and defeat them in combat using items acquired in the overworld.
 
 ## Title Screen
-There are two buttons: Tutorial and Play. Both of them start the game, but the Tutorial button additionally enables one-time tutorial popups that occur during gameplay. Sound can be toggled on and off by clicking on the button in the top-left corner.
+The Title Screen offers two options: "Tutorial" and "Play". Both options start the game, but selecting "Tutorial" enables helpful popups during gameplay. Sound can be toggled on or off by clicking the button in the top-left corner.
 
 ![Screenshot (3367)](https://github.com/emrlk/ReasonED/assets/112445070/c859d3c3-eba6-4813-95b1-d2618de2d030)
 
 ## Overworld
-Depending on the button selected in the title screen, a tutorial popup might appear when entering the overworld for the first time. When such a popup is active, player movement is disabled. The popup can be removed by clicking on the checkmark button within it.
+Upon entering the overworld, players may encounter tutorial popups, depending on their selection on the Title Screen. During a tutorial popup, player movement is disabled until the popup is dismissed by clicking the checkmark button.
 
 ![Screenshot (3368)](https://github.com/emrlk/ReasonED/assets/112445070/ca2ec4b7-f3f8-4316-ae38-d8a3da30322d)
 
-Manny can be moved through the WASD keys. Pressing the ESC key will also bring up an options menu. Currently, the available options are game volume, toggling text-to-speech (TTS) on and off, and TTS volume. The ESC key can be pressed again to close the options menu.
+Manny can be moved using the WASD keys. Pressing the ESC key brings up the options menu, allowing players to adjust game volume, toggle text-to-speech (TTS) on or off, and adjust TTS volume. Pressing ESC again closes the options menu.
 
 ![Screenshot (3370)](https://github.com/emrlk/ReasonED/assets/112445070/264f556a-7ffb-4112-a8a8-9d5b1a22219c)
 
-To interact with the game world, the player must simply collide with an entity. When colliding with an item, an effect will either be applied immediately, or the item will be added to the inventory with a maximum of four items. Colliding with a knight will trigger a challenge.
+Players interact with the game world by colliding with entities. When colliding with an item, its effect is either immediately applied, or the item is added to the inventory, with a maximum of four items. Colliding with a knight triggers a challenge.
 
 ![Screenshot (3382)](https://github.com/emrlk/ReasonED/assets/112445070/edef97d3-1220-4471-a360-cf5c775dc9da)
 
