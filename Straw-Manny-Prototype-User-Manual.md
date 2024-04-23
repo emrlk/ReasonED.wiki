@@ -34,6 +34,9 @@ During combat, the player can click on the enemy knight to do a basic attack. Ba
 
 ![Screenshot (3377)](https://github.com/emrlk/ReasonED/assets/112445070/79511bc6-52f6-4dac-b2ab-a411e23e68e1)
 
+## Strawman Attack
+![image](https://github.com/emrlk/ReasonED/assets/81385165/16fed972-bad6-48a3-8f8f-3daadb10389a)
+
 ## Items
 **Boots**
 
