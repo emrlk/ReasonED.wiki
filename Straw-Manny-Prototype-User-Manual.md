@@ -41,11 +41,13 @@ During combat, the player can click on the enemy knight to do a basic attack. Ba
 
 Defeat 5 Knights to move to the next level. Complete all 3 levels to win! 
 
-![Win](https://github.com/emrlk/ReasonED/assets/101535713/bb67470f-e60d-4b6b-b3be-823ca82caf29)
+![Win](https://github.com/emrlk/ReasonED/assets/101535713/3b678dc6-89bf-4975-8b5b-b3ba26c180e3)
+
 
 But be careful, attack too many straw men and you will lose the game.
 
-![GameOver](https://github.com/emrlk/ReasonED/assets/101535713/1e278a77-c056-4ed4-9736-fd7d4162a33c)
+![GameOver](https://github.com/emrlk/ReasonED/assets/101535713/a0a4f35d-4379-47d1-98ce-de3034855884)
+
 
 ## Items
 **Boots**
