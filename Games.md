@@ -1,7 +1,26 @@
-**Authors:** Dakota Dawe, June Troyer
+**Authors:** Dakota Dawe, June Troyer, Alysha Morgan
 
 # Purpose
 Each game serves a purpose pertaining to a specific logical fallacy. For example, [Straw Manny](#straw-manny) focuses on the straw man fallacy while [Hasty Harry](#hasty-harry) focuses on hasty generalization.
+
+# Game Locations
+Both Straw Manny and Hasty Harry can be accessed from the main menu of our website. Here's where you can find them:
+
+1. From the main menu, click on one of the four buttons:
+   - Elementary
+   - Middle
+   - High
+   - College
+
+![Screenshot (3384)](https://github.com/emrlk/ReasonED/assets/112445070/085416b8-dbda-471e-873a-93c2a952152c)
+
+2. On the next page, click on either "Straw Manny" or "Hasty Harry" to go to the game page.
+
+![Screenshot (3385)](https://github.com/emrlk/ReasonED/assets/112445070/e2ccfe34-6bf9-4abf-9451-8303f6b7b31f)
+
+3. Wait for the game to load, and now you can play!
+
+![Screenshot (3383)](https://github.com/emrlk/ReasonED/assets/112445070/ac9d60a2-7b72-449a-9a64-69760c8b0822)
 
 # Straw Manny
 ### Overview
