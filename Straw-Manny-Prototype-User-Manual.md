@@ -6,20 +6,19 @@ Straw Manny is a hopeful knight who needs better training. He only practices com
 Players will navigate through a training field with Manny where he can run into real opponents as well as find combat abilities. When players run into an opponent, the opponent will present a claim that Manny needs to counter. Players will help him pick the correct response. If the correct one is chosen, players can attack the opponent and use their collected abilities. If the player selects a response to a distorted version of the opponent’s claim (straw man response), Manny misses the opponent and attacks a nearby straw man instead. 
 
 ## Title Screen
-The Title Screen offers two options: "Tutorial" and "Play". Both options start the game, but selecting "Tutorial" enables helpful popups during gameplay. Sound can be toggled on or off by clicking the button in the top-left corner.
+The Title Screen offers two options: "Tutorial" and "Play". Both options start the game, but selecting "Tutorial" enables helpful popups during gameplay that are intended for first-time players. When a tutorial popup appears, player movement/interaction is disabled until the popup's checkmark button is clicked. Sound can be toggled on or off by clicking the button in the top-left corner. 
 
 ![Screenshot (3367)](https://github.com/emrlk/ReasonED/assets/112445070/c859d3c3-eba6-4813-95b1-d2618de2d030)
 
-## Overworld
-Upon entering the overworld, players may encounter tutorial popups, depending on their selection on the Title Screen. During a tutorial popup, player movement is disabled until the popup is dismissed by clicking the checkmark button.
+## Training Grounds
 
 ![Screenshot (3368)](https://github.com/emrlk/ReasonED/assets/112445070/ca2ec4b7-f3f8-4316-ae38-d8a3da30322d)
 
-Manny can be moved using the WASD keys. Pressing the ESC key brings up the options menu, allowing players to adjust game volume, toggle text-to-speech (TTS) on or off, and adjust TTS volume. Pressing ESC again closes the options menu.
+Upon entering the training grounds, Manny can be moved using the WASD keys. Pressing the ESC key opens the options menu, allowing players to adjust game volume, toggle text-to-speech (TTS) on or off, and adjust TTS volume. Pressing ESC again closes the options menu.
 
 ![Screenshot (3370)](https://github.com/emrlk/ReasonED/assets/112445070/264f556a-7ffb-4112-a8a8-9d5b1a22219c)
 
-Players interact with the game world by picking up powerups, combat abilities, and running into enemy knights. When a power-up is picked up, its effect is immediately applied. When a combat ability is picked up, it is added to the player's inventory. Players can collect a maximum of four combat abilities. Colliding with a knight triggers a fallacy challenge.
+Players interact with the game world by picking up powerups, combat abilities, and running into enemy knights. When a powerup is picked up, its effect is immediately applied. When a combat ability is picked up, it is added to the player's inventory. Players can collect a maximum of four combat abilities each level. Colliding with a knight triggers a fallacy challenge.
 
 ![Screenshot (3382)](https://github.com/emrlk/ReasonED/assets/112445070/edef97d3-1220-4471-a360-cf5c775dc9da)
 
