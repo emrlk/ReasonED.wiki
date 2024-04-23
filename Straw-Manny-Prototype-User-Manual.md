@@ -1,4 +1,4 @@
-**Authors:** Daniel Cieslinski, Alysha Morgan, Areeb Nabi, Emily Louk
+**Authors:** Daniel Cieslinski, Alysha Morgan, Areeb Nabi, Emily Louk, June Troyer
 
 # Overview
 Straw Manny is a hopeful knight who needs better training. He only practices combat on fake straw men because they’re easier to hit. As a result, he isn’t a very skilled fighter. Players need to help Manny build his combat skills by attacking real opponents rather than fake ones, teaching the concept of the "straw man" fallacy.
