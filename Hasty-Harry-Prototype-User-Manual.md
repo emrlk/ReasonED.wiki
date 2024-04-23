@@ -1,7 +1,7 @@
-**Authors:** Nolan Marchione
+**Authors:** Nolan Marchione, Emily Louk
 
 # Overview
-The gameplay loop of Hasty Harry is as follows: find artifacts on alien planets, and use them to challenge claims made by Harry about the planet.
+Harry is an astronaut who visits other planets and reports his findings. However, he tends to make hasty generalizations about what he discovers without proper evidence. Players will visit different planets with Harry. On each planet, players must navigate and collect enough information to help Harry avoid generalizing in his planet report. Information will be gathered from artifacts that are hidden around the terrain. Once enough artifacts are collected, the player returns to the spaceship to help Harry with the report. As Harry makes generalizations, players must spot them and use the artifacts they collected to disprove them.
 
 ## Title Screen
 The Title Screen offers two options: "Tutorial" and "Play". Both options start the game, as the tutorial was not finished in time.
