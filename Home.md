@@ -17,4 +17,6 @@ Join us in fostering informed discussions, combating misinformation online, and 
 | [Games](Games)                                       | Brief overview of some of the provided games from ReasonED and how to play them               |
 | [Glossary and Definitions](Glossary-and-Definitions) | Glossary and Definitions                                                                      |
 | [Log In](Log-In)                                     | Understanding how to log in with 2fa (2 factor authentication) for both Students and Teachers |
+| [Straw Manny Prototype User Manual](Straw-Manny-Prototype-User-Manual) | User manual for the Straw Manny prototype game                                       |
+| [Hasty Harry Prototype User Manual](Hasty-Harry-Prototype-User-Manual) | User manual for the Hasty Harry prototype game                                         |
 | [References](References)                             | List of references                                                                            |
