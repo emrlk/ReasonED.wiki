@@ -1,4 +1,4 @@
-**Authors:** Dakota Dawe, June Troyer, Alysha Morgan
+**Authors:** Dakota Dawe, June Troyer, Alysha Morgan, Emily Louk
 
 # Purpose
 Every game requires players to identify a different type of logical fallacy to progress. For example, [Straw Manny](#straw-manny) requires players to respond with non-straw-man responses to defeat enemies. [Hasty Harry](#hasty-harry) requires players to disprove hasty generalizations with evidence they find.
